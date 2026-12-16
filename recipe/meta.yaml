@@ -3,7 +3,7 @@
 
 package:
   name: r-fastverse
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 86002fb57b3a656e83fc3bcc3609320f0d893ba39e2091d4d06ba232633a4bf0
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
